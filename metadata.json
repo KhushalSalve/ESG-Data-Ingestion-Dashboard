@@ -1,0 +1,6 @@
+{
+  "name": "ESG Data Ingestion Dashboard",
+  "description": "Full-stack prototype for ingesting, normalizing, and reviewing multi-source ESG data (SAP, Utility, Concur).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
